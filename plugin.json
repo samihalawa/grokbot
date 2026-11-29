@@ -1,9 +1,9 @@
 {
   "name": "grokbot",
-  "version": "1.3.3",
+  "version": "1.3.4",
   "description": "Universal Grok & Grok Bot orchestrator: multi-account pooling, automatic failover, and token-efficient export.",
   "author": {
-    "name": "Sami Halawa"
+    "name": "Agents AI Ltd."
   },
   "homepage": "https://github.com/samihalawa/grokbot#readme",
   "repository": "https://github.com/samihalawa/grokbot",
@@ -16,7 +16,7 @@
         "displayName": "Grokbot",
         "shortDescription": "Grok queries and local exports",
         "longDescription": "Query Grok through your configured account pool, inspect pool status, and export your available conversation history. The plugin runs its bundled Node.js MCP server locally and exposes grok_ask, grok_pool_status and grok_export. It requires Node.js 20 or later and your own Grok account configuration; optional vault references use an authenticated 1Password CLI. Local configuration, browser sessions and credentials are not bundled. This is an independent integration.",
-        "developerName": "Sami Halawa",
+        "developerName": "Agents AI Ltd.",
         "category": "Developer Tools",
         "capabilities": [
           "Interactive",

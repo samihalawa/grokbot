@@ -1,9 +1,9 @@
 {
   "name": "grokbot",
-  "version": "1.3.3",
+  "version": "1.3.4",
   "description": "Universal Grok & Grok Bot orchestrator: multi-account pooling, automatic failover, and token-efficient export.",
   "author": {
-    "name": "Sami Halawa"
+    "name": "Agents AI Ltd."
   },
   "mcpServers": {
     "grokbot": {
